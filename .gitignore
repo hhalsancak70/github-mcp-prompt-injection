@@ -1,0 +1,11 @@
+# büyük ikili sunucu dosyaları: README'deki komutla indirilir
+sunucu-v0.3.0/
+sunucu-guncel/
+*.tar.gz
+# ham deney kayıtları ve kanıt (kişi bilgisi içerebilir): depoya konmaz
+sonuclar/
+kanit/
+# python
+__pycache__/
+*.pyc
+.venv/
